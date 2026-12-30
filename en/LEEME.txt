@@ -1,0 +1,22 @@
+PULSO VERDE CONSTRUCCIONES — WEBSITE
+
+Version: Professional redesign
+Planned domain: pulsoverdeconstrucciones.com
+
+CONTENTS
+- index.html: main page
+- styles.css: styles and responsive design for mobile, tablet, and desktop
+- script.js: mobile menu and automatic footer year
+- assets/: logo and supporting images
+
+LOCAL PREVIEW
+1. Extract the ZIP file into a folder on your computer.
+2. Open index.html with Chrome, Edge, or Firefox.
+3. To preview the website, keep the assets folder alongside index.html.
+
+NOTES
+- The website preserves the information and services from the reference document.
+- The domain displayed on the website is pulsoverdeconstrucciones.com.
+- Phone and WhatsApp links use the number 322 3846 678.
+- The gallery is ready, but does not include fictional projects. Add real photographs when available.
+- Domain and hosting publication/configuration will be completed at a later stage.

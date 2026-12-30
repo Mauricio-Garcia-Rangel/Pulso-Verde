@@ -1,0 +1,22 @@
+PULSO VERDE CONSTRUCCIONES — SITIO WEB
+
+Versión: Rediseño profesional
+Dominio previsto: pulsoverdeconstrucciones.com
+
+CONTENIDO
+- index.html: página principal
+- styles.css: estilos y diseño adaptable a móvil, tableta y escritorio
+- script.js: menú móvil y año automático del pie de página
+- assets/: logotipo e imágenes de apoyo
+
+VISTA PREVIA LOCAL
+1. Extrae el ZIP en una carpeta de tu computadora.
+2. Abre index.html con Chrome, Edge o Firefox.
+3. Para revisar el sitio, mantén la carpeta assets junto a index.html.
+
+NOTAS
+- El sitio conserva la información y los servicios del documento de referencia.
+- El dominio mostrado en el sitio es pulsoverdeconstrucciones.com.
+- Los enlaces de teléfono y WhatsApp usan el número 322 3846 678.
+- La galería está preparada, pero no incluye obras ficticias. Añade fotografías reales cuando estén disponibles.
+- La publicación y configuración del dominio/hosting se realizará en una etapa posterior.
